@@ -114,4 +114,77 @@ p {
     color: #14243b;
     margin-bottom: 15px;
 }
+.project-card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
 
+.project-card a:hover {
+    color: #14243b;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.contact-links a {
+    background: #14243b;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.contact-links a:hover {
+    background: #2563eb;
+}
+
+footer {
+    background: #14243b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin-left: 0;
+    }
+
+    #home {
+        padding: 80px 7%;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    section {
+        padding: 50px 7%;
+    }
+}

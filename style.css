@@ -61,3 +61,32 @@ h3 {
 p {
     line-height: 1.8;
 }
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.skill-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #dce3ec;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.skill-card h3 {
+    color: #14243b;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: #64748b;
+}
